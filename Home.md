@@ -1,6 +1,6 @@
-Welcome to the soup-recipe wiki!
+# Welcome to the soup-recipe wiki!
 
-The Plan:
-List the ingredients
-Write the instructions
-Publish the recipe
+## The Plan:
+1. List the ingredients
+1. Write the instructions
+1. Publish the recipe
